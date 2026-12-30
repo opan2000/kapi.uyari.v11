@@ -3,7 +3,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Alfa Romeo 147 3D Koyu 1.25x Kesintisiz 3sn v12
+      - name: Alfa Romeo 147 3D Koyu Tam Boyut 3sn v13
         run: |
           mkdir -p app/src/main/java/com/orneksirket/kapiuyari
           mkdir -p app/src/main/res/xml
@@ -55,8 +55,8 @@ jobs:
                   applicationId "com.orneksirket.kapiuyari"
                   minSdk 24
                   targetSdk 33
-                  versionCode 12
-                  versionName "3.2"
+                  versionCode 13
+                  versionName "3.3"
               }
               compileOptions {
                   sourceCompatibility JavaVersion.VERSION_17
@@ -123,11 +123,9 @@ jobs:
               android:width="300dp" android:height="300dp"
               android:viewportWidth="300" android:viewportHeight="300">
 
-              <!-- Zemin Golgesi (Seffaf, Guvenli Ic Kenar Bosluklu) -->
               <path android:fillColor="#55000000"
                   android:pathData="M112,50 Q150,40 188,50 Q204,59 206,84 L206,214 Q204,242 186,252 Q150,262 114,252 Q96,242 94,214 L94,84 Q96,59 112,50 Z"/>
 
-              <!-- Ana Govde (Koyu Metalik Antrasit/Siyah - Tum Hatlari Tam) -->
               <path android:strokeColor="#90A4AE" android:strokeWidth="1.4"
                   android:pathData="M114,47 Q150,37 186,47 Q200,56 202,80 L202,210 Q200,238 184,248 Q150,258 116,248 Q100,238 98,210 L98,80 Q100,56 114,47 Z">
                   <aapt:attr name="android:fillColor">
@@ -141,7 +139,6 @@ jobs:
                   </aapt:attr>
               </path>
 
-              <!-- Kaput Yuzeyi -->
               <path android:pathData="M118,51 Q150,42 182,51 L192,94 L108,94 Z">
                   <aapt:attr name="android:fillColor">
                       <gradient android:type="linear" android:startX="150" android:startY="42" android:endX="150" android:endY="94">
@@ -151,17 +148,14 @@ jobs:
                   </aapt:attr>
               </path>
 
-              <!-- Alfa Romeo V Kaput Cizgileri ve Scudetto -->
               <path android:strokeColor="#546E7A" android:strokeWidth="1.2" android:fillColor="#00000000"
                   android:pathData="M122,92 L143,43 M178,92 L157,43"/>
               <path android:fillColor="#C62828" android:strokeColor="#CFD8DC" android:strokeWidth="1.1"
                   android:pathData="M144,40 L156,40 L150,53 Z"/>
 
-              <!-- Farlar -->
               <path android:fillColor="#ECEFF1" android:pathData="M106,55 Q119,48 130,52 L125,58 Q115,56 106,60 Z"/>
               <path android:fillColor="#ECEFF1" android:pathData="M194,55 Q181,48 170,52 L175,58 Q185,56 194,60 Z"/>
 
-              <!-- On Cam -->
               <path android:strokeColor="#455A64" android:strokeWidth="1"
                   android:pathData="M110,94 Q150,86 190,94 L183,126 Q150,121 117,126 Z">
                   <aapt:attr name="android:fillColor">
@@ -173,7 +167,6 @@ jobs:
                   </aapt:attr>
               </path>
 
-              <!-- Tavan -->
               <path android:strokeColor="#455A64" android:strokeWidth="1"
                   android:pathData="M118,127 Q150,123 182,127 L180,192 Q150,196 120,192 Z">
                   <aapt:attr name="android:fillColor">
@@ -185,17 +178,14 @@ jobs:
                   </aapt:attr>
               </path>
 
-              <!-- Yan Camlar -->
               <path android:fillColor="#0C1824" android:pathData="M104,108 L115,126 L115,188 L104,183 Z"/>
               <path android:fillColor="#0C1824" android:pathData="M196,108 L185,126 L185,188 L196,183 Z"/>
 
-              <!-- Yan Aynalar -->
               <path android:fillColor="#1E2228" android:strokeColor="#90A4AE" android:strokeWidth="1"
                   android:pathData="M98,103 L83,108 Q81,112 85,115 L98,112 Z"/>
               <path android:fillColor="#1E2228" android:strokeColor="#90A4AE" android:strokeWidth="1"
                   android:pathData="M202,103 L217,108 Q219,112 215,115 L202,112 Z"/>
 
-              <!-- Arka Cam -->
               <path android:strokeColor="#455A64" android:strokeWidth="1"
                   android:pathData="M120,194 Q150,198 180,194 L187,224 Q150,231 113,224 Z">
                   <aapt:attr name="android:fillColor">
@@ -206,7 +196,6 @@ jobs:
                   </aapt:attr>
               </path>
 
-              <!-- Arka Stoplar ve Alfa Logosu -->
               <path android:fillColor="#C62828" android:pathData="M108,236 Q126,241 140,239 L138,244 Q122,246 106,241 Z"/>
               <path android:fillColor="#C62828" android:pathData="M192,236 Q174,241 160,239 L162,244 Q178,246 194,241 Z"/>
               <path android:fillColor="#CFD8DC" android:pathData="M147,241 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0"/>
@@ -677,5 +666,5 @@ jobs:
       - run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
-          name: Alfa147-KapiUyari-3D-Tam-v12
+          name: Alfa147-KapiUyari-3D-Tam-v13
           path: app/build/outputs/apk/debug/app-debug.apk
